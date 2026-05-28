@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <h1>User Management</h1>
+
+        <section>
+            <h2>Create User</h2>
+            <form id="createUserForm">
+                <label>
+                    Name
+                    <input type="text" id="createName" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" id="createEmail" required>
+                </label>
+
+                <label>
+                    Gender
+                    <select id="createGender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </label>
+
+                <label>
+                    Status
+                    <select id="createStatus" required>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                </label>
+
+                <button type="submit">Create User</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Update User</h2>
+            <form id="updateUserForm">
+                <label>
+                    User ID
+                    <input type="number" id="updateId" required>
+                </label>
+
+                <label>
+                    Name
+                    <input type="text" id="updateName" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" id="updateEmail" required>
+                </label>
+
+                <label>
+                    Gender
+                    <select id="updateGender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </label>
+
+                <label>
+                    Status
+                    <select id="updateStatus" required>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                </label>
+
+                <button type="submit">Update User</button>
+            </form>
+        </section>
+
+        <section>
+            <div class="table-header">
+                <h2>Users</h2>
+                <button type="button" id="refreshUsersButton">Refresh</button>
+            </div>
+
+            <p id="message"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Gender</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="usersTableBody"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
